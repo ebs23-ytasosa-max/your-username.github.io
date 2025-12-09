@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUBAS Innovation Fair 2024 - Schedule</title>
+    <style>
+        /* Reset and basic styles */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #fff;
+            border-bottom: 1px solid #ddd;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 1rem;
+        }
+        .nav-logo {
+            font-weight: bold;
+            color: #0077cc;
+            font-size: 1.25rem;
+        }
+        .nav-links {
+            display: flex;
+            gap: 1rem;
+        }
+        .nav-links a {
+            padding: 0.5rem;
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .nav-links a.active {
+            background-color: #0077cc;
+            color: #fff;
+            border-radius: 4px;
+        }
+        .nav-links a:hover {
+            background-color: #eee;
+            border-radius: 4px;
+        }
+
+        /* Mobile menu */
+        .menu-btn {
+            display: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+        }
+        .mobile-menu {
+            display: none;
+            flex-direction: column;
+            padding: 0.5rem 1rem;
+            background-color: #fff;
+            border-bottom: 1px solid #ddd;
+        }
+        .mobile-menu a {
+            padding: 0.5rem 0;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('http://static.photos/technology/1200x630/42') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+            padding: 6rem 1rem;
+        }
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Schedule Buttons */
+        .schedule-nav {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            margin: 2rem 0;
+            flex-wrap: wrap;
+        }
+        .schedule-nav button {
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            background-color: #ddd;
+            color: #333;
+            transition: all 0.3s;
+        }
+        .schedule-nav button.active {
+            background-color: #0077cc;
+            color: #fff;
+        }
+
+        /* Schedule Items */
+        .schedule-content {
+            max-width: 900px;
+            margin: 0 auto 3rem;
+        }
+        .schedule-day {
+            display: none;
+        }
+        .schedule-item {
+            background-color: #fff;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .schedule-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+        }
+        .schedule-item h3 {
+            margin-bottom: 0.5rem;
+        }
+        .tags {
+            margin-top: 0.5rem;
+        }
+        .tag {
+            display: inline-block;
+            padding: 0.2rem 0.5rem;
+            margin-right: 0.5rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+        }
+        .main-hall { background-color: #cce5ff; color: #0077cc; }
+        .workshop { background-color: #f8d7da; color: #c82333; }
+        .showcase { background-color: #d4edda; color: #155724; }
+        .network { background-color: #fff3cd; color: #856404; }
+        .keynote { background-color: #e2d9f3; color: #5a2e8a; }
+        .awards { background-color: #d4edda; color: #155724; }
+
+        /* CTA Section */
+        .cta {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 4rem 1rem;
+        }
+        .cta h2 {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        .cta p {
+            margin-bottom: 1.5rem;
+        }
+        .cta a {
+            display: inline-block;
+            padding: 0.75rem 1.5rem;
+            margin: 0.5rem;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        .cta .btn-primary {
+            background-color: #0077cc;
+            color: #fff;
+        }
+        .cta .btn-primary:hover {
+            background-color: #005fa3;
+        }
+        .cta .btn-secondary {
+            background-color: #555;
+            color: #fff;
+        }
+        .cta .btn-secondary:hover {
+            background-color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: #ccc;
+            padding: 3rem 1rem;
+        }
+        footer h3 {
+            margin-bottom: 1rem;
+            color: #fff;
+        }
+        footer ul {
+            list-style: none;
+            margin-bottom: 1rem;
+        }
+        footer a {
+            color: #ccc;
+        }
+        footer a:hover {
+            color: #fff;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .menu-btn { display: block; }
+            .mobile-menu { display: flex; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="nav-logo">MUBAS Innovation Fair</div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="schedule.html" class="active">Schedule</a>
+                <a href="register.html">Register</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="menu-btn" id="menu-btn">&#9776;</div>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="register.html">Register</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <h1>Event Schedule</h1>
+        <p>Plan your visit with our detailed schedule of activities, presentations, and special events.</p>
+    </section>
+
+    <!-- Schedule Navigation -->
+    <div class="schedule-nav">
+        <button class="active" data-day="day1">Day 1: Oct 15</button>
+        <button data-day="day2">Day 2: Oct 16</button>
+        <button data-day="day3">Day 3: Oct 17</button>
+    </div>
+
+    <!-- Schedule Content -->
+    <div class="schedule-content">
+        <!-- Day 1 -->
+        <div id="day1" class="schedule-day" style="display:block;">
+            <div class="schedule-item">
+                <h3>08:00 - 09:00: Registration & Welcome Coffee</h3>
+                <p>Check-in and network with other attendees over light refreshments.</p>
+                <div class="tags"><span class="tag main-hall">Main Hall</span></div>
+            </div>
+            <div class="schedule-item">
+                <h3>09:00 - 10:30: Opening Ceremony</h3>
+                <p>Official opening with keynote speeches from university leadership and special guests.</p>
+                <div class="tags">
+                    <span class="tag main-hall">Main Hall</span>
+                    <span class="tag keynote">Keynote</span>
+                </div>
+            </div>
+            <div class="schedule-item">
+                <h3>10:30 - 12:00: Project Showcase Begins</h3>
+                <p>Students present their projects to judges and visitors. First round of judging begins.</p>
+                <div class="tags">
+                    <span class="tag main-hall">Exhibition Hall</span>
+                    <span class="tag showcase">Showcase</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Day 2 -->
+        <div id="day2" class="schedule-day">
+            <div class="schedule-item">
+                <h3>09:00 - 10:30: Keynote: Industry Trends in Tech</h3>
+                <p>Insights from a leading tech entrepreneur on the future landscape.</p>
+                <div class="tags">
+                    <span class="tag main-hall">Main Hall</span>
+                    <span class="tag keynote">Keynote</span>
+                </div>
+            </div>
+            <div class="schedule-item">
+                <h3>10:30 - 12:00: Project Judging: Round 2</h3>
+                <p>Final round of judging for the innovation projects.</p>
+                <div class="tags">
+                    <span class="tag main-hall">Exhibition Hall</span>
+                    <span class="tag showcase">Showcase</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Day 3 -->
+        <div id="day3" class="schedule-day">
+            <div class="schedule-item">
+                <h3>09:00 - 10:30: Innovation Keynote: The Road Ahead</h3>
+                <p>Inspirational talk on sustaining innovation and future opportunities.</p>
+                <div class="tags">
+                    <span class="tag main-hall">Main Hall</span>
+                    <span class="tag keynote">Keynote</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta">
+        <h2>Ready to Be Part of the Innovation?</h2>
+        <p>Whether you're a student with a project to showcase, an industry professional looking for talent, or simply curious about innovation, we welcome you to join us.</p>
+        <a href="register.html" class="btn-primary">Register Now</a>
+        <a href="contact.html" class="btn-secondary">Contact Us</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div>
+            <h3>MUBAS Innovation Fair</h3>
+            <p>Promoting innovation and entrepreneurship among students since 2010.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="gallery.html">Project Gallery</a></li>
+                <li><a href="schedule.html">Schedule</a></li>
+                <li><a href="register.html">Registration</a></li>
+                <li><a href="testimonials.html">Testimonials</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            var menu = document.getElementById('mobile-menu');
+            if(menu.style.display === "flex") {
+                menu.style.display = "none";
+            } else {
+                menu.style.display = "flex";
+            }
+        });
+
+        // Schedule day switching
+        document.querySelectorAll('.schedule-nav button').forEach(button => {
+            button.addEventListener('click', function() {
+                var day = this.getAttribute('data-day');
+
+                // Hide all schedule days
+                document.querySelectorAll('.schedule-day').forEach(d => d.style.display = 'none');
+
+                // Show selected day
+                document.getElementById(day).style.display = 'block';
+
+                // Update active button
+                document.querySelectorAll('.schedule-nav button').forEach(btn => btn.classList.remove('active'));
+                this.classList.add('active');
+            });
+        });
+    </script>
+
+</body>
+</html>

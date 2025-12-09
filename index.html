@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title><b>MUBAS INNOVATION FAIR 2025<b></title>
+<style>
+    /* Reset & base */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; background-color: #f9fafb; color: #333; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Navigation */
+    nav {
+        background: #fff;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        position: sticky; top: 0; z-index: 50;
+    }
+    .nav-container {
+        max-width: 1200px; margin: 0 auto;
+        display: flex; justify-content: space-between; align-items: center;
+        padding: 0.5rem 1rem;
+    }
+    .logo { display: flex; align-items: center; font-weight: bold; font-size: 1.25rem; color: #007bff; }
+    .logo-icon { width: 30px; height: 30px; background-color: #007bff; margin-right: 0.5rem; display: inline-block; }
+    .nav-links { display: flex; gap: 1rem; }
+    .nav-links a { padding: 0.25rem 0.5rem; font-weight: 500; color: #555; border-bottom: 2px solid transparent; transition: 0.3s; }
+    .nav-links a.active, .nav-links a:hover { color: #007bff; border-bottom: 2px solid #007bff; }
+    .menu-btn { display: none; font-size: 1.5rem; cursor: pointer; }
+    @media (max-width: 768px) {
+        .nav-links { display: none; flex-direction: column; gap: 0; background: #fff; border-top: 1px solid #ddd; }
+        .nav-links a { padding: 0.75rem 1rem; border-bottom: 1px solid #eee; }
+        .menu-btn { display: block; }
+        .nav-links.show { display: flex; }
+    }
+
+    /* Hero Section */
+    .hero {
+        background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('http://static.photos/technology/1200x630/42') center/cover no-repeat;
+        color: #fff;
+        text-align: center;
+        padding: 6rem 1rem;
+    }
+    .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+    .hero p { font-size: 1.25rem; margin-bottom: 2rem; max-width: 700px; margin-left: auto; margin-right: auto; }
+    .hero .buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+    .hero .buttons a { padding: 0.75rem 1.5rem; border-radius: 6px; font-weight: bold; transition: 0.3s; }
+    .btn-primary { background: #007bff; color: #fff; }
+    .btn-primary:hover { background: #0056b3; }
+    .btn-secondary { background: #fff; color: #007bff; }
+    .btn-secondary:hover { background: #eaeaea; }
+
+    /* Footer */
+    footer {
+        background: #222;
+        color: #ccc;
+        padding: 5rem 1rem; /* Increased height */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-container {
+        max-width: 1600px;
+        margin: 0 auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(500px, 1fr));
+        gap: 3rem; /* More spacing between columns */
+    }
+    footer h3 { font-size: 1.25rem; margin-bottom: 1rem; color: #fff; }
+    footer a { color: #ccc; }
+    footer a:hover { color: #fff; }
+    .footer-bottom { text-align: center; margin-top: 3rem; font-size: 1rem; color: #777; }
+
+    /* Newsletter */
+    .newsletter input { padding: 0.5rem; border: none; border-radius: 4px 0 0 4px; width: 70%; }
+    .newsletter button { padding: 0.5rem 1rem; border: none; background: #007bff; color: #fff; border-radius: 0 4px 4px 0; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="nav-container">
+        <div class="logo"><span class="logo-icon"></span><b>MUBAS INNOVATION FAIR<b></div>
+        <div class="menu-btn" id="menu-btn">&#9776;</div>
+        <div class="nav-links" id="nav-links">
+            <a href="index.html" class="active">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="schedule.html">Schedule</a>
+            <a href="register.html">Register</a>
+            <a href="testimonials.html">Testimonials</a>
+            <a href="contact.html">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1><b>MUBAS INNOVATION FAIR 2025<b></h1>
+    <p>Showcasing groundbreaking student projects in technology, business, and applied sciences</p>
+    <div class="buttons">
+        <a href="register.html" class="btn-primary">Register Now</a>
+        <a href="#about" class="btn-secondary">Learn More</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-container">
+        <div>
+            <h3><b>MUBAS INNOVATION FAIR 2025<b></h3>
+            <p>Promoting innovation and entrepreneurship among students since 2010.</p>
+        </div>
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a><br>
+            <a href="about.html">About</a><br>
+            <a href="gallery.html">Project Gallery</a><br>
+            <a href="schedule.html">Schedule</a><br>
+            <a href="register.html">Registration</a><br>
+            <a href="testimonials.html">Testimonials</a><br>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div>
+            <h3>Event Details</h3>
+            <p>October 15-17, 2024</p>
+            <p>MUBAS Main Campus, Chichiri, Blantyre</p>
+            <p>9:00 AM - 5:00 PM Daily</p>
+        </div>
+        <div>
+            <h3>Newsletter</h3>
+            <p>Stay updated with the latest news about the Innovation Fair.</p>
+            <form class="newsletter">
+                <input type="email" placeholder="Your email">
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+    <div class="footer-bottom">&copy; 2024 MUBAS Innovation Fair. All rights reserved.</div>
+</footer>
+
+<script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const navLinks = document.getElementById('nav-links');
+    menuBtn.addEventListener('click', () => { navLinks.classList.toggle('show'); });
+</script>
+
+</body>
+</html>

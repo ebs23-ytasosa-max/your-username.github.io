@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUBAS Innovation Fair 2024 - Gallery</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+
+    <style>
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), 
+                        url('http://static.photos/technology/1200x630/42');
+            background-size: cover;
+            background-position: center;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body class="font-sans bg-gray-50">
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <i data-feather="cpu" class="text-blue-600 h-8 w-8"></i>
+                    <span class="ml-2 text-xl font-bold text-blue-600">MUBAS Innovation Fair</span>
+                </div>
+
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-blue-600 font-medium">Home</a>
+                    <a href="about.html" class="text-gray-700 hover:text-blue-600 font-medium">About</a>
+                    <a href="gallery.html" class="text-blue-600 font-medium border-b-2 border-blue-600 px-1">Gallery</a>
+                    <a href="schedule.html" class="text-gray-700 hover:text-blue-600 font-medium">Schedule</a>
+                    <a href="register.html" class="text-gray-700 hover:text-blue-600 font-medium">Register</a>
+                    <a href="testimonials.html" class="text-gray-700 hover:text-blue-600 font-medium">Testimonials</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-blue-600 font-medium">Contact</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn">
+                        <i data-feather="menu" class="text-gray-700 h-7 w-7"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-3 px-4">
+            <a href="index.html" class="block py-2">Home</a>
+            <a href="about.html" class="block py-2">About</a>
+            <a href="gallery.html" class="block py-2 text-blue-600">Gallery</a>
+            <a href="schedule.html" class="block py-2">Schedule</a>
+            <a href="register.html" class="block py-2">Register</a>
+            <a href="testimonials.html" class="block py-2">Testimonials</a>
+            <a href="contact.html" class="block py-2">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-bg text-white py-20 text-center">
+        <h1 class="text-5xl font-bold mb-4" data-aos="fade-up">Our Innovation Gallery</h1>
+        <p class="text-xl" data-aos="fade-up" data-aos-delay="100">
+            Explore groundbreaking innovations from our talented students.
+        </p>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12" data-aos="fade-up">Featured Projects</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <!-- Card 1 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card" data-aos="fade-up">
+                    <img src="images/Technician Farmer Use Wifi Computer Control Agriculture Drone Stock Photo - Image of engineer, flying_ 100275932.jfif" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Smart Agriculture System</h3>
+                        <p class="text-gray-600 mb-4">Real-time monitoring and automated irrigation for increased yield.</p>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card" data-aos="fade-up" data-aos-delay="100">
+                    <img src="images/Discover how Artificial Intelligence is….jfif" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">AI-Powered Medical Diagnosis</h3>
+                        <p class="text-gray-600 mb-4">Early disease detection using machine learning models.</p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="images/Embrace eco-friendly living_ Our waste management….jfif" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Eco-Friendly Waste Management</h3>
+                        <p class="text-gray-600 mb-4">Smart bins + optimized routes = cleaner cities.</p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card" data-aos="fade-up" data-aos-delay="300">
+                    <img src="images/4e5dab63-7d52-4661-adbf-2c27eb603565.jfif" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Renewable Energy Solutions</h3>
+                        <p class="text-gray-600 mb-4">Low-cost solar & wind innovations for rural electrification.</p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card" data-aos="fade-up" data-aos-delay="400">
+                    <img src="images/XREADY LAB VR EDUCATION.jfif" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Educational VR Platform</h3>
+                        <p class="text-gray-600 mb-4">Immersive learning in virtual reality.</p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden project-card" data-aos="fade-up" data-aos-delay="500">
+                    <img src="images/b6a5f008-8cad-42ca-bcae-e81382a90afc.jfif" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">FinTech Mobile Application</h3>
+                        <p class="text-gray-600 mb-4">Secure budgeting & investment app.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="text-center text-gray-400">&copy; 2024 MUBAS Innovation Fair. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // AOS Init
+        AOS.init({ duration: 800, once: true });
+
+        // Feather Icons
+        feather.replace();
+    </script>
+
+</body>
+</html>
